@@ -27,44 +27,44 @@
 #### mvn test => [INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0 => [INFO] BUILD SUCCESS
 
 <p align="center">
-  <img src="lab12-starter\image\result.png" alt="result" width="full"/>
+  <img src="image/result.png" alt="result" width="full"/>
 </p>
 
 #### mvn test -Dtest=BankAccountTest => Expected: Tests run: 9, Failures: 0, Errors: 0
 
 <p align="center">
-  <img src="lab12-starter\image\result1.png" alt="result1" width="full"/>
+  <img src="image/result1.png" alt="result1" width="full"/>
 </p>
 
 #### mvn test -Dtest=UserRepositoryTest => Tests run: 6, Failures: 0
 
 <p align="center">
-  <img src="lab12-starter\image\result2.png" alt="result2" width="full"/>
+  <img src="image/result2.png" alt="result2" width="full"/>
 </p>
 
 #### mvn test -Dtest=FileConfigLoaderTest => Tests run: 3, Failures: 0
 
 <p align="center">
-  <img src="lab12-starter\image\result3.png" alt="result3" width="full"/>
+  <img src="image/resul3.png" alt="result3" width="full"/>
 </p>
 
 #### mvn test -Dtest=RetryExecutorTest => Tests run: 5, Failures: 0
 
 <p align="center">
-  <img src="lab12-starter\image\result4.png" alt="result4" width="full"/>
+  <img src="image/result4.png" alt="result4" width="full"/>
 </p>
 
 #### mvn test -Dtest=SimpleCircuitBreakerTest => Tests run: 7, Failures: 0
 
 <p align="center">
-  <img src="lab12-starter\image\result5.png" alt="result5" width="full"/>
+  <img src="image/result5.png" alt="result5" width="full"/>
 </p>
 
 ### Бонус онооны даалгавар: RetryExecutor + SimpleCircuitBreaker-ыг хослуулсан 'ResilientClient' ангийг жижиг fault-injection тесттэй хамт нэмсэн.
 #### mvn test -Dtest=ResilientClientTest => Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
 
 <p align="center">
-  <img src="lab12-starter\image\bonus.png" alt="bonus" width="full"/>
+  <img src="image/bonus.png" alt="bonus" width="full"/>
 </p>
 
 ---
